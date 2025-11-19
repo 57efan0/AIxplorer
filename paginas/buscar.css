@@ -3,7 +3,7 @@
    =========================== */
 
 .buscar-main {
-  max-width: 1200px;   /* contenido centrado, como en el resto del sitio */
+  max-width: 1200px;   
   margin: 0 auto;
   padding: 40px 20px;
 }
@@ -68,14 +68,13 @@
    CATEGORÍAS (FULL-WIDTH)
    =========================== */
 
-/* Esta sección se “escapa” del max-width del main
-   y ocupa todo el ancho de la ventana */
+
 .categories {
   width: 100vw;
-  margin-left: calc(50% - 50vw);  /* truco para full-bleed */
+  margin-left: calc(50% - 50vw);  
   margin-right: calc(50% - 50vw);
   margin-top: 60px;
-  margin-bottom: 80px;            /* espacio con Trending IA */
+  margin-bottom: 80px;            
   padding: 3rem 0;
   background-color: #fff;
 }
@@ -88,7 +87,7 @@
 
 /* Contenedor interno centrado para las cards */
 .category-grid {
-  max-width: 1200px;              /* mismo ancho que el contenido normal */
+  max-width: 1200px;              
   margin: 0 auto;
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -133,7 +132,6 @@
    TRENDING IA + MÁS POPULARES
    =========================== */
 
-/* Contenedor general de la sección */
 
 .trending-section {
   display: flex;
@@ -191,7 +189,7 @@
   margin-bottom: 20px;
 }
 
-/* Tarjeta estilo "card grande" */
+
 
 .trending-card {
   display: flex;
@@ -247,9 +245,9 @@
    RESPONSIVE
    =========================== */
 
-/* Tablet: apilamos un poco mejor y reducimos columnas */
+
 @media (max-width: 900px) {
-  /* TOP: Buscar */
+
   .buscar-top {
     flex-direction: column;
     gap: 20px;
@@ -259,12 +257,11 @@
     width: 100%;
   }
 
-  /* Categorías: de 5 → 3 columnas */
+
   .category-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
-  /* Trending: columnas apiladas */
   .trending-section {
     flex-direction: column;
     gap: 30px;
@@ -276,14 +273,14 @@
   }
 }
 
-/* Mobile: una sola columna, textos más chicos */
+
 @media (max-width: 600px) {
-  /* MAIN padding más chico */
+
   .buscar-main {
     padding: 20px 16px;
   }
 
-  /* Título principal */
+ 
   .buscar-left h2 {
     font-size: 2.2rem;
   }
@@ -302,13 +299,13 @@
     text-align: center;
   }
 
-  /* Categorías: 1 columna */
+  
   .category-grid {
     grid-template-columns: 1fr;
     gap: 1.5rem;
   }
 
-  /* Trending cards: ocupan todo el ancho */
+ 
   .trending-card {
     padding: 16px;
   }
